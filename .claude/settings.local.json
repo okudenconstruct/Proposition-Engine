@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r proposition-engine-app/proposition-engine-app/* .)",
+      "Bash(cp proposition-engine-app/proposition-engine-app/.gitignore .)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
